@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مِداد · تطبيق ملاحظات عربي مجاني لأندرويد يعمل بلا إنترنت</title>
+<meta name="description" content="مِداد تطبيق ملاحظات عربي مجاني لأندرويد: مجلدات ووسوم وألوان، بحث يفهم العربية، ملاحظة سريعة، وقفل بالبصمة. بياناتك على جوالك فقط، بلا إنترنت وبلا حساب.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="../fonts/plex_arabic_400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../fonts/alexandria_800.ttf" as="font" type="font/ttf" crossorigin>
+<meta name="theme-color" content="#F6F3EC">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="مِداد · ملاحظاتك على جهازك فقط">
+<meta property="og:description" content="تطبيق ملاحظات عربي مجاني لأندرويد: بحث يفهم العربية، ملاحظة سريعة، قفل بالبصمة. بلا إنترنت، بلا حساب.">
+<meta property="og:image" content="https://abood2596.github.io/midad/img/og.png">
+<meta property="og:url" content="https://abood2596.github.io/midad/">
+<link rel="canonical" href="https://abood2596.github.io/midad/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Alexandria;src:url(../fonts/alexandria_800.ttf);font-weight:800;font-display:swap}
+@font-face{font-family:Plex;src:url(../fonts/plex_arabic_400.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url(../fonts/plex_arabic_600.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Amiri;src:url(../fonts/amiri_400.ttf);font-display:swap}
+:root{--paper:#F6F3EC;--card:#FFFDF8;--ink:#0A1A38;--accent:#4350D4;--onAccent:#FFFFFF;--gold:#8A6A1C;--muted:#566070;--line:rgba(10,26,56,.15);--night:#0A1A38;--nightInk:#F4EFE3;--nightLine:#0A1A38;--goldL:#E0A43A;--glow:rgba(67,80,212,.28);--frame:#0A1A38;--noteBg:rgba(67,80,212,.08);--stickyBg:rgba(246,243,236,.95)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Plex,"Noto Sans Arabic",Tahoma,sans-serif;font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.pattern{position:relative;overflow:hidden;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='36' viewBox='0 0 120 36'%3E%3Cpath d='M0 35.5H120' stroke='%230A1A38' stroke-opacity='.07'/%3E%3Ccircle cx='60' cy='18' r='1.4' fill='%234B57D8' fill-opacity='.10'/%3E%3C/svg%3E");background-size:120px}
+@supports (overflow:clip){.pattern{overflow:clip}}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:2px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:10px;font-family:Alexandria,sans-serif;font-weight:800;font-size:26px;text-decoration:none;line-height:1}
+.brand img{width:36px;height:36px;border-radius:9px;display:block}
+.top small{color:var(--muted);font-size:14px}
+.hero{position:relative;padding:18px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:0 40px}
+.hero>*{min-width:0}
+.glow{position:absolute;width:min(380px,100vw);height:min(380px,100vw);border-radius:50%;background:radial-gradient(circle,var(--glow),rgba(0,0,0,0) 68%);top:120px;left:max(-150px,-30vw);pointer-events:none}
+.kicker{position:relative;display:flex;align-items:center;gap:12px;color:var(--gold);font-family:Amiri,serif;font-size:22px;margin:2px 0 10px}
+.kicker:before,.kicker:after{content:"";flex:1;height:1px;background:var(--gold);opacity:.5}
+h1{position:relative;font-family:Alexandria,sans-serif;font-weight:800;font-size:clamp(29px,8.2vw,46px);line-height:1.3;margin:0 0 10px}
+h1 em{font-style:normal;color:var(--accent);white-space:nowrap}
+.lead{position:relative;color:var(--muted);font-size:17px;margin:0 0 18px}
+.dl{display:flex;min-width:0;align-items:center;justify-content:space-between;gap:12px;background:var(--accent);color:var(--onAccent);text-decoration:none;padding:17px 22px;border-radius:6px;font-family:Alexandria,sans-serif;font-weight:800;font-size:21px;line-height:1.3;box-shadow:0 10px 26px var(--glow);transition:transform .15s}
+.dl:active{transform:scale(.98)}
+.dl .arrow{font-size:26px;line-height:1}
+.dl small{display:block;font-family:Plex,sans-serif;font-weight:400;font-size:13px;opacity:.88}
+.fine{color:var(--muted);font-size:14px;margin:10px 0 0;text-align:center}
+.checks{position:relative;list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:15px}
+.checks li:before{content:"✓";color:var(--accent);font-weight:600;margin-inline-end:6px}
+.peek{position:relative;margin:24px auto 0;width:min(78%,300px);height:300px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.phone{border:7px solid var(--frame);border-radius:28px;overflow:hidden;background:var(--frame);box-shadow:0 14px 30px rgba(0,0,0,.2)}
+.phone img{display:block;width:100%;height:auto;aspect-ratio:589/1278}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-family:Alexandria,sans-serif;font-weight:800;font-size:clamp(23px,6vw,30px);line-height:1.4;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 20px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 6px}
+.stats b{display:block;font-family:Alexandria,sans-serif;font-weight:800;font-size:44px;line-height:1;color:var(--accent)}
+.stats span{display:block;margin-top:6px;color:var(--muted);font-size:14px}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;margin:0 -20px;scrollbar-width:thin}
+.shot{flex:0 0 58%;max-width:230px;scroll-snap-align:center;margin:0}
+.shot figcaption{margin:10px 2px 0;font-size:15px;font-weight:600;line-height:1.5}
+.hint{color:var(--muted);font-size:13px;margin:4px 0 0}
+.feat{list-style:none;padding:0;margin:0;display:grid;gap:0 32px}
+.feat li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.feat b{font-family:Alexandria,sans-serif;font-weight:800;font-size:22px;color:var(--accent);min-width:34px;line-height:1.5}
+.feat strong{display:block;font-weight:600}
+.feat span{color:var(--muted);font-size:15px}
+.trust{background:var(--night);color:var(--nightInk);padding:26px 22px;border-radius:6px;border:1px solid var(--nightLine)}
+.trust h2{color:var(--nightInk)}
+.trust .sub{color:var(--nightInk);opacity:.78}
+.trust ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.trust li{padding-inline-start:28px;position:relative}
+.trust li:before{content:"✓";position:absolute;inset-inline-start:0;color:var(--goldL);font-weight:600}
+.trust li span{display:block;font-size:14px;opacity:.75}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.step{padding:14px 0;border-bottom:1px solid var(--line)}
+.step h3{margin:0 0 2px;font-size:18px;font-family:Alexandria,sans-serif;font-weight:800;line-height:1.5}
+.step h3:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;margin-inline-end:8px;background:var(--accent);color:var(--onAccent);border-radius:50%;font-size:15px;vertical-align:2px}
+.step p{margin:0;color:var(--muted);font-size:15px;padding-inline-start:36px}
+.note{background:var(--noteBg);border-inline-start:4px solid var(--accent);padding:14px 16px;margin-top:18px;font-size:15px;border-radius:0 4px 4px 0}
+.note b{display:block}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;list-style:none;padding:15px 0 15px 30px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;left:4px;top:12px;color:var(--accent);font-weight:600;font-size:22px}
+details[open] summary:after{content:"−"}
+details p{color:var(--muted);margin:-4px 0 16px;font-size:15px}
+.share{display:flex;gap:10px;flex-wrap:wrap}
+.share a,.share button{flex:1;min-width:140px;text-align:center;padding:14px;border:1.5px solid var(--ink);background:transparent;border-radius:6px;font:600 16px Plex,sans-serif;color:var(--ink);text-decoration:none;cursor:pointer}
+.share .wa{background:var(--ink);color:var(--paper)}
+footer{padding:26px 0 110px;color:var(--muted);font-size:13px;text-align:center;border-top:1px solid var(--line)}
+footer p{margin:4px 0}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--stickyBg);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s;z-index:5}
+.sticky.show{transform:none}
+.sticky .dl{max-width:620px;margin:0 auto;padding:12px 18px;font-size:18px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:380px){
+  .wrap{padding:0 16px}
+  .shots{padding:4px 16px 14px;margin:0 -16px}
+  .brand{font-size:23px}
+  .top small{font-size:13px}
+  .kicker{font-size:19px}
+  .lead{font-size:16px}
+  .dl{padding:15px 18px;font-size:19px}
+  .trust{padding:22px 16px}
+  .stats b{font-size:36px}
+}
+@media (min-width:760px){
+  .hero{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;padding-top:34px}
+  .hero .kicker{grid-column:1/-1}
+  .peek{grid-column:2;width:280px;height:auto;margin:0 auto;-webkit-mask-image:none;mask-image:none}
+  .glow{top:60px;left:-60px}
+  .feat{grid-template-columns:1fr 1fr}
+  .shots{justify-content:center}
+  .shot{flex-basis:190px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.mk{background:#FAF7F2;color:#1B2B3A;font-size:10.5px;line-height:1.45;aspect-ratio:589/1278;display:flex;flex-direction:column;padding:12px 10px 10px;position:relative;overflow:hidden;text-align:right}
+.mk .bar{display:flex;justify-content:space-between;align-items:center;font-family:Alexandria,sans-serif;font-weight:800;font-size:15px;margin-bottom:8px;color:#0A1A38}
+.mk .bar i{font-style:normal;font-weight:400;font-size:12px;opacity:.55;letter-spacing:3px}
+.mk .search{background:#ECE7DD;border-radius:20px;padding:7px 12px;color:#6c6a62;margin-bottom:7px}
+.mk .chips{display:flex;gap:5px;margin-bottom:8px;flex-wrap:nowrap;overflow:hidden}
+.mk .chips span{border:1px solid #cfc9bc;border-radius:12px;padding:2px 9px;white-space:nowrap}
+.mk .chips .on{background:#1F4E5F;color:#fff;border-color:#1F4E5F}
+.mk h6{margin:6px 2px 4px;font-size:10px;font-weight:600;color:#6c6a62}
+.mk .card{background:#fff;border-radius:10px;padding:8px 10px;margin-bottom:6px;border-inline-start:4px solid var(--c);box-shadow:0 1px 3px rgba(10,26,56,.1)}
+.mk .card b{display:block;font-size:11.5px}
+.mk .card p{margin:1px 0 3px;color:#59574f}
+.mk .card small{color:#8a877d;font-size:9px}
+.mk .fab{position:absolute;left:12px;bottom:12px;width:40px;height:40px;border-radius:14px;background:#4B57D8;color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:0 4px 10px rgba(75,87,216,.45)}
+.mk .ttl{font-family:Alexandria,sans-serif;font-weight:800;font-size:16px;margin:6px 2px 8px;color:#0A1A38}
+.mk .ln{padding:5px 2px;border-bottom:1px dashed #ddd6c8}
+.mk .ln u{display:inline-block;width:11px;height:11px;border:1.5px solid #1F4E5F;border-radius:3px;vertical-align:-2px;margin-inline-end:7px;text-decoration:none}
+.mk .ln u.ck{background:#1F4E5F}
+.mk .ln s{color:#9a978c}
+.mk .tools{position:absolute;right:8px;left:8px;bottom:10px;background:#fff;border-radius:14px;padding:8px 6px;display:flex;justify-content:space-around;box-shadow:0 2px 8px rgba(10,26,56,.18);font-weight:600;color:#1F4E5F}
+.mk .cnt{color:#8a877d;font-size:9.5px;margin:8px 2px}
+.mk .sec{font-weight:600;color:#4B57D8;margin:10px 2px 4px;font-size:10.5px}
+.mk .row{background:#fff;border-radius:10px;padding:8px 10px;margin-bottom:5px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mk .row small{display:block;color:#8a877d;font-size:9px;line-height:1.35}
+.mk .seg{display:flex;border:1px solid #cfc9bc;border-radius:12px;overflow:hidden}
+.mk .seg span{padding:2px 7px;font-size:9.5px}
+.mk .seg .on{background:#1F4E5F;color:#fff}
+.mk .sw{flex:0 0 28px;height:16px;border-radius:9px;background:#4B57D8;position:relative}
+.mk .sw:after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:#fff;top:2px;left:2px}
+.mk .btn2{border:1px solid #1F4E5F;border-radius:8px;padding:4px 10px;color:#1F4E5F;font-weight:600;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="pattern">
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#" aria-label="مِداد، أعلى الصفحة"><img src="img/icon-512.png" alt="" width="36" height="36">مِداد</a>
+    <small>تطبيق أندرويد · مجاني</small>
+  </header>
+  <div class="hero">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="kicker" aria-hidden="true">لتدوّن فكرتك قبل أن تضيع</div>
+    <div>
+      <h1>ملاحظاتك بالعربية، <em>على جهازك</em> فقط</h1>
+      <p class="lead">مِداد تطبيق ملاحظات لأندرويد، عربي أولًا: اكتب فكرتك بسرعة، ورتّبها بمجلدات ووسوم وألوان، وابحث فيها بسهولة. يعمل بلا إنترنت، وبياناتك مشفّرة على جوالك.</p>
+      <a class="dl" id="dl" href="midad-1.0.2.apk" download>
+        <span>حمّل مِداد مجانًا<small>ملف midad-1.0.2.apk · 11.5 ميغابايت</small></span><span class="arrow" aria-hidden="true">↓</span>
+      </a>
+      <p class="fine">لأندرويد 8 أو أحدث · الإصدار 1.0.2 · <a href="#install">كيف أثبّته؟</a></p>
+      <ul class="checks"><li>بلا إعلانات</li><li>بلا حساب</li><li>يعمل بلا إنترنت</li></ul>
+    </div>
+    <div class="peek"><div class="phone"><div class="mk" role="img" aria-label="رسم توضيحي لشاشة الملاحظات في مِداد"><div class="bar"><span>مِداد</span><i>⋮</i></div><div class="search">ابحث في ملاحظاتك</div><div class="chips"><span class="on">الكل</span><span>الوارد</span><span>المفضلة</span><span>الأرشيف</span></div><h6>مثبتة</h6><div class="card" style="--c:#E0A43A"><b>خطة الأسبوع</b><p>مراجعة التقرير، موعد الطبيب، ترتيب المكتب…</p><small>اليوم · 24 كلمة</small></div><h6>الملاحظات</h6><div class="card" style="--c:#1F4E5F"><b>أفكار للمشروع</b><p>عنوان جديد للصفحة الرئيسية وفكرة للشعار.</p><small>أمس · 41 كلمة</small></div><div class="card" style="--c:#4B57D8"><b>قائمة السوق</b><p>خبز، زيتون، شاي، ليمون.</p><small>أمس · 9 كلمات</small></div><div class="card" style="--c:#B4543A"><b>اقتباس أعجبني</b><p>لا تؤجّل ما تستطيع أن تبدأه الآن.</p><small>الأحد · 8 كلمات</small></div><div class="fab">+</div></div></div></div>
+  </div>
+</div>
+</div>
+
+<div class="wrap">
+  <section><div class="stats"><div><b>30</b><span>يومًا تبقى الملاحظة في السلة</span></div><div><b>0</b><span>أذونات إنترنت</span></div><div><b>2</b><span>لغتا الواجهة: العربية والإنجليزية</span></div></div><p class="sub" style="margin-top:18px">قاعدة بيانات مشفّرة، ومفتاحها محفوظ في خزنة أندرويد (Keystore). ولا ملاحظة تضيع بالخطأ: السلة تحفظها 30 يومًا، وفي الحذف زر «تراجع».</p></section>
+
+  <section>
+    <h2>كيف يبدو</h2>
+    <p class="sub">رسوم توضيحية بأسلوب التطبيق (الأمثلة المكتوبة فيها للتوضيح فقط).</p>
+    <div class="shots" tabindex="0" aria-label="لقطات من التطبيق، مرّر يمينًا ويسارًا"><figure class="shot"><div class="phone"><div class="mk" role="img" aria-label="رسم توضيحي لشاشة الملاحظات في مِداد"><div class="bar"><span>مِداد</span><i>⋮</i></div><div class="search">ابحث في ملاحظاتك</div><div class="chips"><span class="on">الكل</span><span>الوارد</span><span>المفضلة</span><span>الأرشيف</span></div><h6>مثبتة</h6><div class="card" style="--c:#E0A43A"><b>خطة الأسبوع</b><p>مراجعة التقرير، موعد الطبيب، ترتيب المكتب…</p><small>اليوم · 24 كلمة</small></div><h6>الملاحظات</h6><div class="card" style="--c:#1F4E5F"><b>أفكار للمشروع</b><p>عنوان جديد للصفحة الرئيسية وفكرة للشعار.</p><small>أمس · 41 كلمة</small></div><div class="card" style="--c:#4B57D8"><b>قائمة السوق</b><p>خبز، زيتون، شاي، ليمون.</p><small>أمس · 9 كلمات</small></div><div class="card" style="--c:#B4543A"><b>اقتباس أعجبني</b><p>لا تؤجّل ما تستطيع أن تبدأه الآن.</p><small>الأحد · 8 كلمات</small></div><div class="fab">+</div></div></div><figcaption>كل ملاحظاتك مرتبة، والمثبتة في الأعلى</figcaption></figure><figure class="shot"><div class="phone"><div class="mk" role="img" aria-label="رسم توضيحي لمحرر الملاحظات في مِداد"><div class="bar"><span>←</span><i>⋮</i></div><div class="ttl">قائمة السوق</div><div class="ln"><u class="ck"></u><s>خبز</s></div><div class="ln"><u class="ck"></u><s>زيتون</s></div><div class="ln"><u></u>شاي</div><div class="ln"><u></u>ليمون</div><div class="ln">• ملاحظة: مرّ على الجيران</div><div class="cnt">آخر تعديل: اليوم · 9 كلمات</div><div class="tools"><span>عنوان</span><span><b>B</b></span><span>•</span><span>1.</span><span>☑</span></div></div></div><figcaption>محرّر بتنسيق خفيف ومهام بمربعات</figcaption></figure><figure class="shot"><div class="phone"><div class="mk" role="img" aria-label="رسم توضيحي لإعدادات مِداد"><div class="bar"><span>الإعدادات</span><i>←</i></div><div class="sec">المظهر</div><div class="row"><span>المظهر</span><div class="seg"><span class="on">حسب النظام</span><span>فاتح</span><span>داكن</span></div></div><div class="row"><span>الخط<small>بلكس العربي (افتراضي)</small></span></div><div class="sec">الحماية</div><div class="row"><span>قفل التطبيق<small>بالبصمة أو رمز الهاتف</small></span><div class="sw"></div></div><div class="sec">النسخ الاحتياطي</div><div class="row"><span>لم تُحفظ أي نسخة بعد.</span></div><div class="row"><div class="btn2">احفظ نسخة</div><div class="btn2">استعد نسخة</div></div></div></div><figcaption>مظهر وقفل ونسخ احتياطي</figcaption></figure></div>
+    <p class="hint" aria-hidden="true">← مرّر لترى المزيد</p>
+  </section>
+
+  <section>
+    <h2>ماذا يقدّم لك</h2>
+    <ul class="feat"><li><b>01</b><div><strong>كتابة صافية بتنسيق خفيف</strong><span>عنوان، وخط عريض، وقوائم نقطية ومرقمة، ومهام بمربعات. مع وضع للكتابة ووضع للقراءة، وتراجع وإعادة.</span></div></li><li><b>02</b><div><strong>ملاحظة سريعة من أي مكان</strong><span>زر في الإعدادات السريعة، وودجت على الشاشة الرئيسية، واختصار على أيقونة التطبيق.</span></div></li><li><b>03</b><div><strong>رتّبها كما تحب</strong><span>مجلدات ووسوم وألوان، وتثبيت للمهم، ومفضلة وأرشيف.</span></div></li><li><b>04</b><div><strong>بحث يفهم العربية</strong><span>يتجاوز اختلاف الهمزات والتاء المربوطة والتشكيل والتطويل والأرقام العربية، ويظلّل النتائج.</span></div></li><li><b>05</b><div><strong>احفظ في مِداد من أي تطبيق</strong><span>شارك نصًّا أو رابطًا من أي تطبيق واحفظه ملاحظةً بضغطة.</span></div></li><li><b>06</b><div><strong>قفل ببصمتك أو رمز الجوال</strong><span>ويخفي محتوى التطبيق من قائمة التطبيقات الأخيرة.</span></div></li><li><b>07</b><div><strong>نسخة احتياطية مشفّرة بكلمة سر</strong><span>احفظها في Google Drive أو على جوالك. الاستعادة لا تكرّر الملاحظات وتُبقي الأحدث تعديلًا. ويذكّرك التطبيق إن مضى شهر بلا نسخة.</span></div></li><li><b>08</b><div><strong>على ذوقك</strong><span>فاتح أو داكن، وواجهة بالعربية أو الإنجليزية، وخط بلكس العربي أو خط النسخ، وحجم نص تضبطه.</span></div></li></ul>
+  </section>
+
+  <section id="safe">
+    <div class="trust">
+      <h2>خصوصيتك</h2>
+      <p class="sub">حقائق تستطيع التحقق منها بنفسك في إعدادات جوالك:</p>
+      <ul><li>لا يطلب إذن الإنترنت أصلًا، فلا يستطيع إرسال ملاحظاتك لأحد.<span>تراه في إعدادات جوالك، في صفحة التطبيق ثم «الأذونات».</span></li><li>لا يطلب إلا البصمة (إن فعّلت القفل).<span>لا يصل إلى صورك ولا جهات اتصالك.</span></li><li>بلا حساب، بلا إعلانات، بلا مشتريات.</li><li>قاعدة البيانات مشفّرة (SQLCipher)، ومفتاحها في خزنة أندرويد.</li><li>ملاحظاتك على جوالك فقط، ونسختك الاحتياطية تحفظها وتستعيدها بنفسك.</li></ul>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2>التثبيت في دقيقة</h2>
+    <p class="sub">مِداد ليس على جوجل بلاي، فيُثبَّت من الملف مباشرة. قد تختلف الكلمات قليلًا حسب جوالك.</p>
+    <ol class="steps"><li class="step"><h3>حمّل الملف</h3><p>إن سألك المتصفح عن الملف، اختر «تنزيل» أو «تنزيل على أي حال».</p></li><li class="step"><h3>افتح الملف</h3><p>من إشعار التنزيل، أو من «الملفات» ثم «التنزيلات».</p></li><li class="step"><h3>اسمح بالتثبيت</h3><p>أول مرة فقط: اضغط «الإعدادات»، وفعّل «السماح من هذا المصدر»، ثم ارجع.</p></li><li class="step"><h3>اضغط «تثبيت» ثم «فتح»</h3><p>وإن ظهرت رسالة Play Protect، اقرأ الملاحظة بالأسفل.</p></li></ol>
+    <div class="note"><b>لماذا قد يحذّرك جوالك؟</b>يعرض أندرويد تنبيه Play Protect لأي تطبيق لم يأتِ من المتجر، لا لأنه وجد فيه ضررًا. إن عُرض عليك فحص التطبيق فوافق، أو اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال».</div>
+  </section>
+
+  <section>
+    <h2>أسئلة شائعة</h2>
+    <details><summary>لم يبدأ التنزيل، ماذا أفعل؟</summary><p>إن فتحت الصفحة من داخل واتساب أو فيسبوك، افتحها في متصفح Chrome ثم اضغط «حمّل» مرة أخرى.</p></details><details><summary>لماذا ليس على جوجل بلاي؟</summary><p>النشر على المتجر يحتاج حساب مطوّر مدفوعًا لا يتيسّر لنا الآن. لذلك يُنشر الملف من هذه الصفحة.</p></details><details><summary>هل هو مجاني فعلًا؟</summary><p>نعم، بلا إعلانات ولا مشتريات داخل التطبيق.</p></details><details><summary>ماذا لو نسيت كلمة سر النسخة الاحتياطية؟</summary><p>لا يمكن استرجاع تلك النسخة. اكتب كلمة السر في مكان آمن.</p></details><details><summary>كيف أحدّثه؟</summary><p>حمّل الملف الأحدث من هذه الصفحة وثبّته فوق القديم. ملاحظاتك تبقى كما هي.</p></details><details><summary>هل يعمل على الآيفون؟</summary><p>لا، هو لأندرويد فقط حاليًا.</p></details>
+  </section>
+
+  <section>
+    <h2>أرسله لمن يحتاجه</h2>
+    <p class="sub">لمن يحب أن يكتب أفكاره بالعربية.</p>
+    <div class="share">
+      <a class="wa" id="wa" href="https://wa.me/?text=">إرسال عبر واتساب</a>
+      <button type="button" id="copy">نسخ الرابط</button>
+    </div>
+    <p class="sr" id="copied" aria-live="polite"></p>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>مِداد · الإصدار 1.0.2</p>
+    <p>الخطوط Alexandria وIBM Plex Sans Arabic وAmiri برخصة SIL Open Font License.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true"><a class="dl" tabindex="-1" href="midad-1.0.2.apk" download><span>حمّل مِداد مجانًا · 11.5 ميغا</span><span class="arrow">↓</span></a></div>
+
+<script>
+(function(){
+  var url = location.href.split('#')[0];
+  var msg = 'تطبيق مِداد: ملاحظات عربية على جوالك بلا إنترنت، مجاني ومشفّر:\n' + url;
+  document.getElementById('wa').href = 'https://wa.me/?text=' + encodeURIComponent(msg);
+  var c = document.getElementById('copy'), live = document.getElementById('copied');
+  function done(){ c.textContent = 'نُسخ الرابط ✓'; live.textContent = 'نُسخ الرابط'; setTimeout(function(){ c.textContent = 'نسخ الرابط'; }, 2500); }
+  c.addEventListener('click', function(){
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(url).then(done, function(){ prompt('انسخ الرابط:', url); }); }
+    else { prompt('انسخ الرابط:', url); }
+  });
+  var dl = document.getElementById('dl'), st = document.getElementById('sticky');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(e){ var on = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; st.classList.toggle('show', on); st.setAttribute('aria-hidden', on ? 'false' : 'true'); st.firstElementChild.tabIndex = on ? 0 : -1; }).observe(dl);
+  }
+})();
+</script>
+</body>
+</html>

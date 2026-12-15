@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سيف الله · تطبيق أندرويد مجاني لرحلة التعافي من العادة في تسعين يومًا</title>
+<meta name="description" content="سيف الله تطبيق أندرويد خاص ومجاني يرافقك تسعين يومًا للتعافي من العادة: بطاقة لكل يوم، وزر للرغبة الآن، ورتب لا تسقط بالزلّة. بلا إنترنت وبلا حساب.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="../fonts/plex_arabic_400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../fonts/alexandria_800.ttf" as="font" type="font/ttf" crossorigin>
+<meta name="theme-color" content="#0E1319">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="سيف الله · رحلة التسعين يومًا">
+<meta property="og:description" content="تطبيق أندرويد خاص ومجاني: بطاقة لكل يوم، وزر للرغبة الآن، ورتب لا تسقط بالزلّة. بلا إنترنت، بلا حساب.">
+<meta property="og:image" content="https://abood2596.github.io/saifullah/img/og.png">
+<meta property="og:url" content="https://abood2596.github.io/saifullah/">
+<link rel="canonical" href="https://abood2596.github.io/saifullah/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Alexandria;src:url(../fonts/alexandria_800.ttf);font-weight:800;font-display:swap}
+@font-face{font-family:Plex;src:url(../fonts/plex_arabic_400.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url(../fonts/plex_arabic_600.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Amiri;src:url(../fonts/amiri_400.ttf);font-display:swap}
+:root{--paper:#0E1319;--card:#161D25;--ink:#F2EBDD;--accent:#F2A65A;--onAccent:#1A1208;--gold:#C8A061;--muted:#A8A396;--line:rgba(242,235,221,.14);--night:#161D25;--nightInk:#F2EBDD;--nightLine:rgba(200,160,97,.35);--goldL:#E9C47A;--glow:rgba(242,166,90,.30);--frame:#05080B;--noteBg:rgba(242,166,90,.09);--stickyBg:rgba(14,19,25,.95)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Plex,"Noto Sans Arabic",Tahoma,sans-serif;font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.pattern{position:relative;overflow:hidden;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C8A061' stroke-opacity='.09' stroke-width='1.2'%3E%3Crect x='24' y='24' width='48' height='48'/%3E%3Crect x='24' y='24' width='48' height='48' transform='rotate(45 48 48)'/%3E%3C/g%3E%3C/svg%3E");background-size:96px}
+@supports (overflow:clip){.pattern{overflow:clip}}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:2px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:10px;font-family:Alexandria,sans-serif;font-weight:800;font-size:26px;text-decoration:none;line-height:1}
+.brand img{width:36px;height:36px;border-radius:9px;display:block}
+.top small{color:var(--muted);font-size:14px}
+.hero{position:relative;padding:18px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:0 40px}
+.hero>*{min-width:0}
+.glow{position:absolute;width:min(380px,100vw);height:min(380px,100vw);border-radius:50%;background:radial-gradient(circle,var(--glow),rgba(0,0,0,0) 68%);top:120px;left:max(-150px,-30vw);pointer-events:none}
+.kicker{position:relative;display:flex;align-items:center;gap:12px;color:var(--gold);font-family:Amiri,serif;font-size:22px;margin:2px 0 10px}
+.kicker:before,.kicker:after{content:"";flex:1;height:1px;background:var(--gold);opacity:.5}
+h1{position:relative;font-family:Alexandria,sans-serif;font-weight:800;font-size:clamp(29px,8.2vw,46px);line-height:1.3;margin:0 0 10px}
+h1 em{font-style:normal;color:var(--accent);white-space:nowrap}
+.lead{position:relative;color:var(--muted);font-size:17px;margin:0 0 18px}
+.dl{display:flex;min-width:0;align-items:center;justify-content:space-between;gap:12px;background:var(--accent);color:var(--onAccent);text-decoration:none;padding:17px 22px;border-radius:6px;font-family:Alexandria,sans-serif;font-weight:800;font-size:21px;line-height:1.3;box-shadow:0 10px 26px var(--glow);transition:transform .15s}
+.dl:active{transform:scale(.98)}
+.dl .arrow{font-size:26px;line-height:1}
+.dl small{display:block;font-family:Plex,sans-serif;font-weight:400;font-size:13px;opacity:.88}
+.fine{color:var(--muted);font-size:14px;margin:10px 0 0;text-align:center}
+.checks{position:relative;list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;font-size:15px}
+.checks li:before{content:"✓";color:var(--accent);font-weight:600;margin-inline-end:6px}
+.peek{position:relative;margin:24px auto 0;width:min(78%,300px);height:300px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.phone{border:7px solid var(--frame);border-radius:28px;overflow:hidden;background:var(--frame);box-shadow:0 14px 30px rgba(0,0,0,.2)}
+.phone img{display:block;width:100%;height:auto;aspect-ratio:589/1278}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-family:Alexandria,sans-serif;font-weight:800;font-size:clamp(23px,6vw,30px);line-height:1.4;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 20px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 6px}
+.stats b{display:block;font-family:Alexandria,sans-serif;font-weight:800;font-size:44px;line-height:1;color:var(--accent)}
+.stats span{display:block;margin-top:6px;color:var(--muted);font-size:14px}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;margin:0 -20px;scrollbar-width:thin}
+.shot{flex:0 0 58%;max-width:230px;scroll-snap-align:center;margin:0}
+.shot figcaption{margin:10px 2px 0;font-size:15px;font-weight:600;line-height:1.5}
+.hint{color:var(--muted);font-size:13px;margin:4px 0 0}
+.feat{list-style:none;padding:0;margin:0;display:grid;gap:0 32px}
+.feat li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.feat b{font-family:Alexandria,sans-serif;font-weight:800;font-size:22px;color:var(--accent);min-width:34px;line-height:1.5}
+.feat strong{display:block;font-weight:600}
+.feat span{color:var(--muted);font-size:15px}
+.trust{background:var(--night);color:var(--nightInk);padding:26px 22px;border-radius:6px;border:1px solid var(--nightLine)}
+.trust h2{color:var(--nightInk)}
+.trust .sub{color:var(--nightInk);opacity:.78}
+.trust ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.trust li{padding-inline-start:28px;position:relative}
+.trust li:before{content:"✓";position:absolute;inset-inline-start:0;color:var(--goldL);font-weight:600}
+.trust li span{display:block;font-size:14px;opacity:.75}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.step{padding:14px 0;border-bottom:1px solid var(--line)}
+.step h3{margin:0 0 2px;font-size:18px;font-family:Alexandria,sans-serif;font-weight:800;line-height:1.5}
+.step h3:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;margin-inline-end:8px;background:var(--accent);color:var(--onAccent);border-radius:50%;font-size:15px;vertical-align:2px}
+.step p{margin:0;color:var(--muted);font-size:15px;padding-inline-start:36px}
+.note{background:var(--noteBg);border-inline-start:4px solid var(--accent);padding:14px 16px;margin-top:18px;font-size:15px;border-radius:0 4px 4px 0}
+.note b{display:block}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;list-style:none;padding:15px 0 15px 30px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;left:4px;top:12px;color:var(--accent);font-weight:600;font-size:22px}
+details[open] summary:after{content:"−"}
+details p{color:var(--muted);margin:-4px 0 16px;font-size:15px}
+.share{display:flex;gap:10px;flex-wrap:wrap}
+.share a,.share button{flex:1;min-width:140px;text-align:center;padding:14px;border:1.5px solid var(--ink);background:transparent;border-radius:6px;font:600 16px Plex,sans-serif;color:var(--ink);text-decoration:none;cursor:pointer}
+.share .wa{background:var(--ink);color:var(--paper)}
+footer{padding:26px 0 110px;color:var(--muted);font-size:13px;text-align:center;border-top:1px solid var(--line)}
+footer p{margin:4px 0}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--stickyBg);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s;z-index:5}
+.sticky.show{transform:none}
+.sticky .dl{max-width:620px;margin:0 auto;padding:12px 18px;font-size:18px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:380px){
+  .wrap{padding:0 16px}
+  .shots{padding:4px 16px 14px;margin:0 -16px}
+  .brand{font-size:23px}
+  .top small{font-size:13px}
+  .kicker{font-size:19px}
+  .lead{font-size:16px}
+  .dl{padding:15px 18px;font-size:19px}
+  .trust{padding:22px 16px}
+  .stats b{font-size:36px}
+}
+@media (min-width:760px){
+  .hero{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;padding-top:34px}
+  .hero .kicker{grid-column:1/-1}
+  .peek{grid-column:2;width:280px;height:auto;margin:0 auto;-webkit-mask-image:none;mask-image:none}
+  .glow{top:60px;left:-60px}
+  .feat{grid-template-columns:1fr 1fr}
+  .shots{justify-content:center}
+  .shot{flex-basis:190px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="pattern">
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#" aria-label="سيف الله، أعلى الصفحة"><img src="img/icon-512.png" alt="" width="36" height="36">سيف الله</a>
+    <small>تطبيق أندرويد · مجاني</small>
+  </header>
+  <div class="hero">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="kicker" aria-hidden="true">الفارس الهادي</div>
+    <div>
+      <h1>رحلة <em>تسعين يومًا</em>، بهدوء وثبات</h1>
+      <p class="lead">سيف الله تطبيق أندرويد خاص يرافقك يومًا بيوم في التعافي من العادة: بطاقة لكل يوم، وزر لوقت الرغبة، ورتب لا تسقط بالزلّة. كل شيء على جوالك فقط.</p>
+      <a class="dl" id="dl" href="saifullah-0.8.0-debug.apk" download>
+        <span>حمّل سيف الله مجانًا<small>ملف saifullah-0.8.0-debug.apk · 13.9 ميغابايت</small></span><span class="arrow" aria-hidden="true">↓</span>
+      </a>
+      <p class="fine">لأندرويد 8 أو أحدث · الإصدار 0.8.0 (تجريبية) · <a href="#install">كيف أثبّته؟</a></p>
+      <ul class="checks"><li>بلا إنترنت</li><li>بلا حساب</li><li>بياناتك على جوالك</li></ul>
+    </div>
+    <div class="peek"><div class="phone"><img src="img/today.webp" alt="الشاشة الرئيسية في سيف الله: اليوم السابع من تسعين، والدرع، ومهمة اليوم" width="589" height="1278" fetchpriority="high"></div></div>
+  </div>
+</div>
+</div>
+
+<div class="wrap">
+  <section><div class="stats"><div><b>90</b><span>يومًا في الرحلة</span></div><div><b>5</b><span>مراحل</span></div><div><b>12</b><span>رتبة</span></div></div><p class="sub" style="margin-top:18px">لكل يوم بطاقة فيها شرح لما يحدث لك، وخطوة عملية، وسؤال للتأمل. والزلّة لا تمسح رتبتك ولا أيامك النظيفة.</p></section>
+
+  <section>
+    <h2>من داخل التطبيق</h2>
+    <p class="sub">لقطات من التطبيق.</p>
+    <div class="shots" tabindex="0" aria-label="لقطات من التطبيق، مرّر يمينًا ويسارًا"><figure class="shot"><div class="phone"><img src="img/today.webp" alt="الشاشة الرئيسية: اليوم والدرع ومهمة اليوم" width="589" height="1278" loading="lazy"></div><figcaption>اليوم، والدرع، ومهمة اليوم</figcaption></figure><figure class="shot"><div class="phone"><img src="img/path.webp" alt="طريق التسعين يومًا والمراحل" width="589" height="1278" loading="lazy"></div><figcaption>الطريق: خمس مراحل بتسعين يومًا</figcaption></figure><figure class="shot"><div class="phone"><img src="img/day.webp" alt="بطاقة يوم من الرحلة" width="589" height="1278" loading="lazy"></div><figcaption>بطاقة لكل يوم: شرح وخطوة وسؤال</figcaption></figure><figure class="shot"><div class="phone"><img src="img/ranks.webp" alt="شاشة الرتب" width="589" height="1278" loading="lazy"></div><figcaption>رتب ترتقي بها ولا تسقط منها</figcaption></figure><figure class="shot"><div class="phone"><img src="img/insights.webp" alt="سجلّك بالأرقام" width="589" height="1278" loading="lazy"></div><figcaption>سجلّك: طاقتك ومزاجك ورغبتك</figcaption></figure><figure class="shot"><div class="phone"><img src="img/dns.webp" alt="فلتر المواقع" width="589" height="1278" loading="lazy"></div><figcaption>دليل خطوة بخطوة لفلتر المواقع</figcaption></figure></div>
+    <p class="hint" aria-hidden="true">← مرّر لترى المزيد</p>
+  </section>
+
+  <section>
+    <h2>ماذا يقدّم لك</h2>
+    <ul class="feat"><li><b>01</b><div><strong>رحلة تسعين يومًا بخمس مراحل</strong><span>الانفصال، والمساومة، والطاقة والاختبار، والتثبيت، والهوية الجديدة. لكل يوم بطاقة: شرح وخطوة وسؤال للتأمل.</span></div></li><li><b>02</b><div><strong>زر «عندي رغبة الآن»</strong><span>اضغط مطوّلًا على الدرع: تنفّس موجَّه وعدّاد صمود لربع ساعة، حتى تمرّ الموجة.</span></div></li><li><b>03</b><div><strong>الزلّة لا تمسح تقدّمك</strong><span>رتبتك وأطول سلسلة وأيامك النظيفة تبقى محفوظة، ويتبعها «أسبوع الحذر» بنصائح للأيام الأصعب.</span></div></li><li><b>04</b><div><strong>اثنتا عشرة رتبة</strong><span>من «المرابط» في اليوم الأول إلى «سيف الله» في اليوم 180، وتُحسب على أعلى يوم وصلته.</span></div></li><li><b>05</b><div><strong>تسجيل يومي بخمس نقرات</strong><span>الطاقة والمزاج وقوة الرغبة والنوم وتعب الجسم، مع دفتر قصير، ومنحنى لآخر 14 يومًا.</span></div></li><li><b>06</b><div><strong>حماية بإرشاد واضح</strong><span>دليل لضبط فلتر المواقع (DNS خاص) وإعدادات المحتوى في منصات التواصل، وحارس ليلي يُنبّهك إن طال استخدامك لها.</span></div></li><li><b>07</b><div><strong>قفل وإخفاء</strong><span>قفل ببصمتك أو رمز الجوال، وخيار يمنع لقطات الشاشة ويخفي التطبيق من قائمة التطبيقات الأخيرة.</span></div></li><li><b>08</b><div><strong>نسخة احتياطية بيدك</strong><span>احفظ نسخة من بياناتك في ملف، واستعدها عند تغيير الجوال.</span></div></li></ul>
+  </section>
+
+  <section id="safe">
+    <div class="trust">
+      <h2>خصوصيتك</h2>
+      <p class="sub">حقائق تستطيع التحقق منها بنفسك في إعدادات جوالك:</p>
+      <ul><li>لا يطلب إذن الإنترنت أصلًا، فلا يستطيع إرسال أي شيء لأحد.<span>تراه في إعدادات جوالك، في صفحة التطبيق ثم «الأذونات».</span></li><li>بلا حساب وبلا تتبّع.</li><li>حارس الليل يقرأ مدة الاستخدام فقط.<span>بإذن تعطيه بيدك، ولا يخرج شيء من جوالك.</span></li><li>الزلّة لا تُعاقَب: لا تُمسح رتبتك ولا أيامك النظيفة.</li><li>بياناتك على جوالك فقط، ولا تدخل في النسخ التلقائي لأندرويد.</li></ul>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2>التثبيت في دقيقة</h2>
+    <p class="sub">سيف الله ليس على جوجل بلاي، فيُثبَّت من الملف مباشرة. قد تختلف الكلمات قليلًا حسب جوالك.</p>
+    <ol class="steps"><li class="step"><h3>حمّل الملف</h3><p>إن سألك المتصفح عن الملف، اختر «تنزيل» أو «تنزيل على أي حال».</p></li><li class="step"><h3>افتح الملف</h3><p>من إشعار التنزيل، أو من «الملفات» ثم «التنزيلات».</p></li><li class="step"><h3>اسمح بالتثبيت</h3><p>أول مرة فقط: اضغط «الإعدادات»، وفعّل «السماح من هذا المصدر»، ثم ارجع.</p></li><li class="step"><h3>اضغط «تثبيت» ثم «فتح»</h3><p>وإن ظهرت رسالة Play Protect، اقرأ الملاحظة بالأسفل.</p></li></ol>
+    <div class="note"><b>لماذا قد يحذّرك جوالك؟</b>يعرض أندرويد تنبيه Play Protect لأي تطبيق لم يأتِ من المتجر، لا لأنه وجد فيه ضررًا. إن عُرض عليك فحص التطبيق فوافق، أو اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال».</div>
+  </section>
+
+  <section>
+    <h2>أسئلة شائعة</h2>
+    <details><summary>هل هي نسخة نهائية؟</summary><p>هذه نسخة تجريبية (0.8.0) ما زالت قيد التطوير، فقد تجد فيها أخطاء. بياناتك تبقى على جوالك.</p></details><details><summary>لمن هذا التطبيق؟</summary><p>لمن يريد ترك مشاهدة الإباحية والعادة المرتبطة بها، ويبحث عن خطة يومية هادئة تذكّره بأنه ليس وحده في الطريق. ليس بديلًا عن مختص إن احتجته.</p></details><details><summary>هل أحتاج إنترنت؟</summary><p>لا. التطبيق لا يطلب إذن الإنترنت، ويعمل كله على جوالك.</p></details><details><summary>لم يبدأ التنزيل، ماذا أفعل؟</summary><p>إن فتحت الصفحة من داخل واتساب أو فيسبوك، افتحها في متصفح Chrome ثم اضغط «حمّل» مرة أخرى.</p></details><details><summary>كيف أحدّثه؟</summary><p>حمّل الملف الأحدث من هذه الصفحة وثبّته فوق القديم.</p></details><details><summary>هل يعمل على الآيفون؟</summary><p>لا، هو لأندرويد فقط حاليًا.</p></details>
+  </section>
+
+  <section>
+    <h2>أرسله لمن يحتاجه</h2>
+    <p class="sub">ربما يحتاجها أخ لك ولا يقول.</p>
+    <div class="share">
+      <a class="wa" id="wa" href="https://wa.me/?text=">إرسال عبر واتساب</a>
+      <button type="button" id="copy">نسخ الرابط</button>
+    </div>
+    <p class="sr" id="copied" aria-live="polite"></p>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>سيف الله · الإصدار 0.8.0 (تجريبية)</p>
+    <p>الخطوط Alexandria وIBM Plex Sans Arabic وAmiri برخصة SIL Open Font License.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true"><a class="dl" tabindex="-1" href="saifullah-0.8.0-debug.apk" download><span>حمّل سيف الله مجانًا · 13.9 ميغا</span><span class="arrow">↓</span></a></div>
+
+<script>
+(function(){
+  var url = location.href.split('#')[0];
+  var msg = 'تطبيق سيف الله: رحلة تسعين يومًا للتعافي من العادة، خاص ومجاني وبلا إنترنت:\n' + url;
+  document.getElementById('wa').href = 'https://wa.me/?text=' + encodeURIComponent(msg);
+  var c = document.getElementById('copy'), live = document.getElementById('copied');
+  function done(){ c.textContent = 'نُسخ الرابط ✓'; live.textContent = 'نُسخ الرابط'; setTimeout(function(){ c.textContent = 'نسخ الرابط'; }, 2500); }
+  c.addEventListener('click', function(){
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(url).then(done, function(){ prompt('انسخ الرابط:', url); }); }
+    else { prompt('انسخ الرابط:', url); }
+  });
+  var dl = document.getElementById('dl'), st = document.getElementById('sticky');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function(e){ var on = !e[0].isIntersecting && e[0].boundingClientRect.top < 0; st.classList.toggle('show', on); st.setAttribute('aria-hidden', on ? 'false' : 'true'); st.firstElementChild.tabIndex = on ? 0 : -1; }).observe(dl);
+  }
+})();
+</script>
+</body>
+</html>
